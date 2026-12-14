@@ -99,4 +99,4 @@
 
 ------------
 <p align="center">最后更新：2026 年 12 月 14 日<br /><a href="https://github.com/thmsgbrt/thmsgbrt">版式参考 thmsgbrt</a></p>
-<p align="center"><img alt="Stars" src="https://img.shields.io/github/stars/Emptylee/Emptylee?style=flat-square&labelColor=343b41"/> <img alt="Forks" src="https://img.shields.io/github/forks/Emptylee/Emptylee?style=flat-square&labelColor=343b41"/></p>
+<p align="center"><img alt="Stars" src="https://img.shields.io/github/stars/Emptylee/Emptylee?style=flat-square&labelColor=343b41&v=1"/> <img alt="Forks" src="https://img.shields.io/github/forks/Emptylee/Emptylee?style=flat-square&labelColor=343b41&v=1"/></p>
