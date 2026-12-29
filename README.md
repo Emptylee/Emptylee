@@ -61,25 +61,18 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/Emptylee/zf-frontend"><b>zf-frontend</b></a></td>
-      <td><img alt="Stars" src="https://img.shields.io/github/stars/Emptylee/zf-frontend?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Forks" src="https://img.shields.io/github/forks/Emptylee/zf-frontend?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Issues" src="https://img.shields.io/github/issues/Emptylee/zf-frontend?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/Emptylee/zf-frontend?style=flat-square&labelColor=343b41"/></td>
+      <td><a href="https://github.com/Emptylee/ai-research-workspace"><b>ai-research-workspace</b></a></td>
+      <td><img alt="Stars" src="https://img.shields.io/github/stars/Emptylee/ai-research-workspace?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Forks" src="https://img.shields.io/github/forks/Emptylee/ai-research-workspace?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Issues" src="https://img.shields.io/github/issues/Emptylee/ai-research-workspace?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/Emptylee/ai-research-workspace?style=flat-square&labelColor=343b41"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/Emptylee/masa"><b>masa</b></a></td>
-      <td><img alt="Stars" src="https://img.shields.io/github/stars/Emptylee/masa?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Forks" src="https://img.shields.io/github/forks/Emptylee/masa?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Issues" src="https://img.shields.io/github/issues/Emptylee/masa?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/Emptylee/masa?style=flat-square&labelColor=343b41"/></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/Emptylee/canvastoimage.github.io"><b>canvastoimage.github.io</b></a></td>
-      <td><img alt="Stars" src="https://img.shields.io/github/stars/Emptylee/canvastoimage.github.io?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Forks" src="https://img.shields.io/github/forks/Emptylee/canvastoimage.github.io?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Issues" src="https://img.shields.io/github/issues/Emptylee/canvastoimage.github.io?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/Emptylee/canvastoimage.github.io?style=flat-square&labelColor=343b41"/></td>
+      <td><a href="https://github.com/Emptylee/sharp-log-lens"><b>sharp-log-lens</b></a></td>
+      <td><img alt="Stars" src="https://img.shields.io/github/stars/Emptylee/sharp-log-lens?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Forks" src="https://img.shields.io/github/forks/Emptylee/sharp-log-lens?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Issues" src="https://img.shields.io/github/issues/Emptylee/sharp-log-lens?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/Emptylee/sharp-log-lens?style=flat-square&labelColor=343b41"/></td>
     </tr>
   </tbody>
 </table>
@@ -91,7 +84,6 @@
   <li><a href="https://github.com/Emptylee/apilogin"><b>apilogin</b></a><br/><i>HTML · 更新于 2019 年 12 月</i></li>
   <li><a href="https://github.com/Emptylee/h5_news_jump"><b>h5_news_jump</b></a><br/><i>HTML · 更新于 2019 年 12 月</i></li>
   <li><a href="https://github.com/Emptylee/apipay"><b>apipay</b></a><br/><i>HTML · 更新于 2019 年 10 月</i></li>
-  <li><a href="https://github.com/Emptylee/leedemo"><b>leedemo</b></a><br/><i>更新于 2016 年 9 月</i></li>
 </ul>
 
 <h3>在哪里找到我</h3>
